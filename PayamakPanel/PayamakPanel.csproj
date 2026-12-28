@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
+        <Version>2.3.0</Version>
+        <PackageId>PayamakPanel</PackageId>
+        <Title>PayamakPanel</Title>
+        <Authors>Nima Nosrati</Authors>
+        <Description>library For Payamak-Panel Services</Description>
+        <Copyright>Copyright Nima Nosrati 2019</Copyright>
+        <PackageProjectUrl>https://github.com/nosratiz/Payamak-Panel</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/nosratiz/Payamak-Panel</RepositoryUrl>
+        <PackageTags>sms Payamak</PackageTags>
+        <PackageReleaseNotes>Add netstandard2.0 support (.NET Core, .NET 5 and later). On netstandard2.0, failed requests throw HttpRequestException instead of System.Web.HttpException. Update Newtonsoft.Json to 13.0.1.</PackageReleaseNotes>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    </ItemGroup>
+
+    <ItemGroup Condition="'$(TargetFramework)' == 'net45'">
+        <Reference Include="System.Web" />
+    </ItemGroup>
+
+</Project>
